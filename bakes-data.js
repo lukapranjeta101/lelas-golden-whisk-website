@@ -55,7 +55,6 @@ window.bakeryBakes = [
   { id: "pastries-jaffa-wafer", name: "Jaffa Wafer", croatianName: "Jaffa Oblatne", image: "pastries/jafa wafer.png", alt: "Jaffa Wafer", category: "pastries" },
   { id: "pastries-lemon-layered", name: "Lemon Layered", croatianName: "Bijela Pita", image: "pastries/lemon layered.png", alt: "Lemon Layered", category: "pastries" },
   { id: "pastries-triple-delights", name: "Triple Delights", croatianName: "Trostruki Užitak", image: "pastries/tripple delgihts.png", alt: "Triple Delights", category: "pastries" },
-  { id: "pastries-custard-cream-cake", name: "Custard Cream Cake", croatianName: "Kremšnjita", image: "pastries/Kremšnjita.png", alt: "Custard Cream Cake", category: "pastries" },
   { id: "bread-0063", image: "bread/IMG_0063.jpg", alt: "Golden loaf and round pull-apart bread beneath the bakery sign", category: "bread" },
   { id: "bread-8196", image: "bread/IMG_8196.jpg", alt: "Freshly baked loaves arranged across the kitchen counter", category: "bread" },
   { id: "bread-8198", image: "bread/IMG_8198.jpg", alt: "Stacked golden loaves with braided and smooth tops", category: "bread" },
