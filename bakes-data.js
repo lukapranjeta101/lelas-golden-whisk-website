@@ -8,7 +8,6 @@ window.bakeryBakes = [
   { id: "ferero-cake", name: "Ferero Cake", image: "cakesection/ferero cake.png", alt: "Ferero Cake", category: "cakes" },
   { id: "jafa-cake", name: "Jafa Cake", image: "cakesection/jafa cake.png", alt: "Jafa Cake", category: "cakes" },
   { id: "kinder-bueno-cake", name: "Kinder Bueno Cake", image: "cakesection/kinderbuenoupdated.jpeg", alt: "Kinder Bueno Cake", category: "cakes" },
-  { id: "ledeni-vjetar-cake", name: "Ledeni Vjetar", image: "cakesection/Ledeni Vjetar.jpeg", alt: "Ledeni Vjetar", category: "cakes" },
   { id: "milrem-cake", name: "Milrem Cake", image: "cakesection/milrem cake.png", alt: "Milrem Cake", category: "cakes" },
   { id: "moca-cake", name: "Moca Cake", image: "cakesection/Moca Cake.jpeg", alt: "Moca Cake", category: "cakes" },
   { id: "napoleon-cake", name: "Napoleon Cake", image: "cakesection/napoleoncake.jpeg", alt: "Napoleon Cake", category: "cakes" },
